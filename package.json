@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "@internxt/cli": "1.6.12",
+    "@internxt/cli": "1.6.13",
     "otpauth": "9.6.0"
   }
 }
